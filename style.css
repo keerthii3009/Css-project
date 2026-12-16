@@ -1,0 +1,285 @@
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F8F1E9;
+    font-family: Arial, sans-serif;
+    width: 100%;
+}
+
+
+/* NAVIGATION BAR */
+
+header {
+    width: 100%;
+    background-color: #29211F;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #D6A77A;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    width: 100%;
+    min-height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(30, 20, 15, 0.45),
+            rgba(30, 20, 15, 0.45)
+        ),
+        url("https://images.unsplash.com/photo-1594035910387-fea47794261f?w=1600")
+        center/cover no-repeat;
+
+    padding: 80px 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-tag {
+    color: #F0D5B9;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.hero h2 {
+    font-size: 45px;
+    color: white;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    color: white;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #29211F;
+    color: white;
+    padding: 13px 28px;
+    margin-top: 20px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: #A87952;
+    transform: scale(1.05);
+}
+
+
+/* PRODUCTS SECTION */
+
+.products {
+    width: 100%;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.products h2 {
+    font-size: 30px;
+    color: #29211F;
+}
+
+.section-subtitle {
+    color: #806D60;
+    margin-bottom: 35px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background-color: white;
+    padding: 15px;
+    width: 220px;
+    border-radius: 10px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    color: #29211F;
+}
+
+.product-card button {
+    background-color: #29211F;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* ABOUT AURA SECTION */
+
+.about {
+    background-color: #E8D8C8;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.about-tag {
+    color: #98704E;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.about h2 {
+    color: #29211F;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    color: #59483F;
+    font-size: 16px;
+}
+
+.about h3 {
+    color: #805A3E;
+    margin-top: 25px;
+    font-style: italic;
+}
+
+
+/* HOVER EFFECTS */
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+button:hover {
+    background-color: #A87952;
+    transform: scale(1.05);
+}
+
+
+/* FOOTER */
+
+footer {
+    width: 100%;
+    background-color: #29211F;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 0;
+}
+
+footer h2 {
+    color: #E8D8C8;
+    letter-spacing: 3px;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 10px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 50px 15px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .products {
+        padding: 40px 15px;
+    }
+
+    .product-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-card {
+        width: 85%;
+        max-width: 300px;
+    }
+
+    .about {
+        padding: 50px 20px;
+    }
+
+    footer {
+        padding: 20px 10px;
+    }
+
+}
